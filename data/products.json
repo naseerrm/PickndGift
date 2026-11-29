@@ -106,6 +106,51 @@
       "price": 390,
       "stock": true,
       "description": "Solar Dummy CCTV Camera Light with PIR Motion Sensor & Remote Control. Designed with a realistic CCTV camera appearance, bright LED lights and PIR motion detection, it helps illuminate outdoor areas when movement is detected."
+    },
+    {
+      "id": "smoke-car",
+      "name": "3D 4 Wheel Spray Vehicle Car Remote Control Stunt Car with Spray Effect",
+      "imageFolder": "smoke-car",
+      "category": "Action Toys",
+      "price": 410,
+      "stock": true,
+      "description": "3D 4 Wheel Spray Vehicle Car Remote Control Stunt Car with Spray Effect, perfect for kids and adults who love thrilling races and stunts."
+    },
+    {
+      "id": "helicopter",
+      "name": "Helicopter with Gravity Sensor, Remote Control with Led Light & Rechargable Battery",
+      "imageFolder": "helicopter",
+      "category": "Action Toys",
+      "price": 300,
+      "stock": true,
+      "description": "🚁 HAND GESTURE & REMOTE CONTROL FUN Experience an exciting way to play with the KIDZYMON RC Helicopter. Designed with hand-gesture interaction and remote-control operation, children can enjoy an engaging flying-toy experience while developing coordination and control skills."
+    },
+    {
+      "id": "duck-toy",
+      "name": "Duck Track Toy for Kids – Automatic Stair Climbing Duck Set",
+      "imageFolder": "duck-toy",
+      "category": "Action Toys",
+      "price": 290,
+      "stock": true,
+      "description": "Duck Track Toy for Kids – Automatic Stair Climbing Duck Set with Flashing LED Lights & Music | 3 Duck + 3 Slide Tracks Included | Safe ABS Material "
+    },
+    {
+      "id": "talking-bird",
+      "name": "Talking Bird Toy with Voice-Controlled",
+      "imageFolder": "talking-bird",
+      "category": "Action Toys",
+      "price": 460,
+      "stock": true,
+      "description": "Talking Bird Toy with Voice-Controlled & Built-in Recorder, with Rechargeable USB Type-C Charging Cable Included, for Ages 3+ Boys & Girls (Blue)"
+    },
+    {
+      "id": "spiderman-web-toy",
+      "name": "Superhero Web Shooter Launcher Set for Kids ",
+      "imageFolder": "spiderman-web-toy",
+      "category": "Action Toys",
+      "price": 160,
+      "stock": true,
+      "description": "Superhero Web Shooter Launcher Set for Kids | Spider Style Wrist Blaster with Gloves, Mask & 3 Suction Cup Darts | Fancy Dress Toy | Hulk , Spider-man , Captain America| "
     }
   ]
 }
