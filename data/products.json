@@ -146,11 +146,29 @@
     {
       "id": "spiderman-web-toy",
       "name": "Superhero Web Shooter Launcher Set for Kids ",
-      "imageFolder": "spiderman-web-toy",
+      "imageFolder": "spiderman-web",
       "category": "Action Toys",
       "price": 160,
       "stock": true,
       "description": "Superhero Web Shooter Launcher Set for Kids | Spider Style Wrist Blaster with Gloves, Mask & 3 Suction Cup Darts | Fancy Dress Toy | Hulk , Spider-man , Captain America| "
+    },
+    {
+      "id": "projection-flashlight",
+      "name": "Projection Flashlight for Kids ",
+      "imageFolder": "projection-toys",
+      "category": "Action Toys",
+      "price": 130,
+      "stock": true,
+      "description": "Projection Flashlight for Kids | 3D Animal Projector Torch | 3 Slide Discs (24 Images) | Educational Toy | Birthday Gift for Boys & Girls | 3+ Years"
+    },
+     {
+      "id": "rabbit-bunny-phone",
+      "name": "Rabbit Bunny Phone Toy Mobile Phone for Kids Animal Sound Toy with Light & Music (Multicolor) ",
+      "imageFolder": "rabbit-phone",
+      "category": "Action Toys",
+      "price": 199,
+      "stock": true,
+      "description": "Carrot Style Cute Rabbit Face Pretend Play Cell Phone Toy for Kids & Toddlers - Pink | Musical Learning Phone with Lights, Animal Sounds & Ringtones | Gift for Boys and Girls Child"
     }
   ]
 }
