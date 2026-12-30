@@ -2878,7 +2878,6 @@
                     "Electronic": "🔊",
                     "Plush & Soft Toys": "🧸",
                     "Learning & Puzzles": "🧩",
-                    "Arts & Creative": "🎨"
                     "Arts & Creative": "🎨",
                     "Educational Toys": "📚",
                     "educational toys": "📚",
@@ -3022,7 +3021,6 @@
         function renderPagination(totalPages) {
             const nav = $("pagination");
             nav.replaceChildren();
-            if (totalPages <= 1) {
             if (!filteredProducts.length) {
                 nav.style.display = "none";
                 return;
@@ -3194,13 +3192,8 @@
         async function loadCatalog() {
             try {
                 let catalog = null;
-                // If loaded over HTTP/HTTPS, attempt to fetch latest products.json from web server
                 // If loaded over HTTP/HTTPS, attempt to fetch latest products JSON from web server
                 if (window.location.protocol !== "file:") {
-                    try {
-                        const response = await fetch("data/products.json", { cache: "no-cache" });
-                        if (response.ok) {
-                            catalog = await response.json();
                     for (const url of ["data/products.json", "gitiii.json"]) {
                         try {
                             const response = await fetch(url, { cache: "no-cache" });
@@ -3211,8 +3204,6 @@
                         } catch (fetchErr) {
                             console.warn(`Could not fetch ${url} from server:`, fetchErr);
                         }
-                    } catch (fetchErr) {
-                        console.warn("Could not fetch data/products.json from server, falling back to embedded catalog:", fetchErr);
                     }
                 }
 
