@@ -15,13 +15,8 @@
             "imageFolder": "space-projector-night-light",
             "price": 599,
             "stock": true,
-            "description": "📦 Package Contains: 1 x Starry Projector Night Light, Remote Control, User Manual (Multicolor)\n\n✨ Transform Your Space with a Mesmerizing Galaxy Effect\n\n🚀 360° Adjustable Design\n\n🎮 Remote Control &amp; Timer Function\n\n🌟 Multiple Color Modes\n\n🎁 Perfect Gift for Kids &amp; Space Lovers",
-            "videoLinks": [
-                {
-                    "url": "https://www.instagram.com/reel/Dbgd0lEycFT/?evlk=MmkwOGlkemUxYnRy",
-                    "label": "Watch product video on Instagram"
-                }
-            ]
+            "description": "📦 Package Contains: 1 x Starry Projector Night Light, Remote Control, User Manual (Multicolor)\n\n✨ Transform Your Space with a Mesmerizing Galaxy Effect\n\n🚀 360° Adjustable Design\n\n🎮 Remote Control &amp; Timer Function\n\n🌟 Multiple Color Modes\n\n🎁 Perfect Gift for Kids &amp; Space Lovers"
+           
         },
         {
             "id": "mz-s660-portable-bluetooth-speaker",
@@ -39,13 +34,8 @@
             "imageFolder": "Mini-Remote-Car",
             "price": 699,
             "stock": true,
-            "description": "SUPER TOY Remote Control Intelligent Sensor Drift Car for Kids – 4 Wheel Drive Mini RC Drifting Car with Follow Me, Escape Mode, Music &amp; LED Light Toy Gifts for Boys Girls",
-            "videoLinks": [
-                {
-                    "url": "https://www.instagram.com/reel/DgHabSHSJA2/?evlk=c2MxYWNjb3BkM2I=",
-                    "label": "Watch product video on Instagram"
-                }
-            ]
+            "description": "SUPER TOY Remote Control Intelligent Sensor Drift Car for Kids – 4 Wheel Drive Mini RC Drifting Car with Follow Me, Escape Mode, Music &amp; LED Light Toy Gifts for Boys Girls"
+            
         },
         {
             "id": "video-call-wakitaki",
@@ -54,13 +44,8 @@
             "imageFolder": "Video-Call-WakiTaki",
             "price": 1099,
             "stock": true,
-            "description": "Wakie Talkie Phone Toy for 2-12 Years Rechargeable Talking Smart Phone Mobile Toy for Boys Girls Christmas Gift Birthday Surprise",
-            "videoLinks": [
-                {
-                    "url": "https://www.instagram.com/p/DgFtnYZEsOe/?img_index=2&knvt=MWg0bjNkMThnNW1taw==",
-                    "label": "Watch product video on Instagram"
-                }
-            ]
+            "description": "Wakie Talkie Phone Toy for 2-12 Years Rechargeable Talking Smart Phone Mobile Toy for Boys Girls Christmas Gift Birthday Surprise"
+            
         },
         {
             "id": "mic-speaker",
