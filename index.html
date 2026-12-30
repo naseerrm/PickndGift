@@ -2170,7 +2170,7 @@
             <button class="btn secondary" id="resetFilters" type="button">↺ Reset Filters</button>
         </div>
 
-        <!-- The Product Grid (15 Products Per Page) -->
+        <!-- The Product Grid (14 Products Per Page) -->
         <section class="product-grid" id="products" aria-label="Products"></section>
 
         <!-- Pagination -->
@@ -2263,7 +2263,7 @@
                 "phone": "917812060516",
                 "tel": "+917812060516",
                 "currency": "₹",
-                "itemsPerPage": 15
+                "itemsPerPage": 14
             },
             "products": [
                 {
@@ -2719,7 +2719,7 @@
         };
 
         // Store settings and product state
-        let storeSettings = { phone: "917812060516", tel: "+917812060516", currency: "₹", itemsPerPage: 15 };
+        let storeSettings = { phone: "917812060516", tel: "+917812060516", currency: "₹", itemsPerPage: 14 };
         let products = [];
         let filteredProducts = [];
         let currentPage = 1;
@@ -2918,7 +2918,7 @@
 
         function renderProducts() {
             productsEl.replaceChildren();
-            const perPage = Number(storeSettings.itemsPerPage) || 15;
+            const perPage = Number(storeSettings.itemsPerPage) || 14;
             const totalPages = Math.ceil(filteredProducts.length / perPage) || 1;
             if (currentPage > totalPages && totalPages > 0) currentPage = totalPages;
             const startIndex = (currentPage - 1) * perPage;
@@ -3217,8 +3217,8 @@
                 }
 
                 storeSettings = { ...storeSettings, ...(catalog.store || {}) };
-                // Display 15 products per page with pagination
-                storeSettings.itemsPerPage = 15;
+                // Display 14 products per page with pagination
+                storeSettings.itemsPerPage = 14;
                 products = Array.isArray(catalog.products) ? catalog.products : [];
 
                 // Auto discover images & videos for each product
